@@ -1,0 +1,39 @@
+This package is the MMUpdater. It contains a collection of 
+packages which update and/or enhance the functionality of MMOS2.
+These updates are intended for ArcaOS. While it may work to install
+some components on Warp 4 and eCS systems this has not been tested
+and is not supported.
+The folders for these programs and/or their READMEs are created
+in the Multimedia folder in the Programs folder on the desktop.
+For more information about the individual packages see their 
+README files.
+
+The packages include:
+1) TimidityMCD-2-10-4-1 & timidity_eawpats_r12.1 Which together
+provide plugin support for MIDI audio files 
+Note: Requires CWMM 0.3.0 or higher which is only present in 
+ArcaOS 5.1 and higher. See "7)" below for 5.0 systems 
+2) MMioMP3-1-3-0 provides MP3 audio file plugin support.
+3) MMioFlac-1-1-0 Updates Flac support to 1.4.3 fixes converting files to
+the Flac format
+4) MMioVorbis-1-1-0 Updates Vorbis support to 1.3.7 and ogg support to 1.3.5
+5) Mplayer-1-5-9-1 Installs Mplayer as the default video player for CWMM 
+if SMplayer isn't installed
+6) SMplayer-1-5-9-1 Installs SMplayer as the default video player for CWMM
+requires Mplayer be installed.
+7) CWMM-0-3-1.wpi Updates CWMM to 0.3.1 on ArcaOS systems. This is an external
+package which must be in the same directory as the MMUpdater package.
+The install directory for all packages is fixed to assure that required
+secondary installation functions (minstall) work correctly.
+
+Dependencies: These should already be installed on an ArcaOS system
+All packages:
+libc
+libgcc
+mplayer/smplayer:
+libstdc++(6)
+libsupc++(6)
+zlib
+Qt4 
+The audio libraries have all been statically linked.
+

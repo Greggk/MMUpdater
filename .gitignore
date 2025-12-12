@@ -1,0 +1,13 @@
+build_smplayer.cmd
+masterwpiplan.wis
+mplayer.WIS
+mplayerhobbes.txt
+smplayer.wis
+smplayerhobbes.txt
+History/
+*.red
+minstall.log
+!*.exe
+!*.dll
+!*.sym
+

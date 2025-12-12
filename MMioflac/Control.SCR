@@ -1,0 +1,20 @@
+package="MMAudio Pak 2"
+codepage=437
+filelist="MASTER.DSK"
+groupcount=1
+munitcount=1
+medianame="MMAudio Pak 2 Install"
+
+/*** Destination Directorys ***/
+destindir = "\\MMOS2\\DLL\\"                           = 0
+destindir = "\\MMOS2\\INSTALL\\"                       = 1
+
+ssgroup=1
+sssize=327
+ssname="MMIOFLAC"
+ssversion="0.3.0"
+ssinich="MMIOFLAC.SCR"
+ssselect="YES"
+sstermdll="install.dll"
+sstermdllentry="InstallExtension"
+ssdllinputparms="FLA"
